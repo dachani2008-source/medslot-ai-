@@ -211,7 +211,7 @@ export function LandingPage({
               <div className="relative h-full min-h-[340px] lg:min-h-[440px] rounded-2xl overflow-hidden border border-[#E6DFD2] shadow-[0_18px_42px_-20px_rgba(52,60,53,0.22)] bg-[#EFECE4]">
                 {!heroImgError ? (
                   <img
-                    src="/src/assets/images/clinic_luxury_atrium_1797575659342.jpg"
+                    src="./src/assets/images/clinic_luxury_atrium_1797575659342.jpg"
                     alt="Sunlit MEDSLOT private outpatient clinic reception atrium with travertine stone walls and sage armchairs"
                     referrerPolicy="no-referrer"
                     onError={() => setHeroImgError(true)}

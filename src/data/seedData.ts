@@ -14,7 +14,7 @@ export const DEFAULT_DOCTORS: Doctor[] = [
     name: 'Dr. Aarav Mehta',
     specialty: 'Interventional Cardiology',
     room: 'Suite 201',
-    avatar: '/src/assets/images/doctor_aarav_mehta_1797574156753.jpg',
+    avatar: './src/assets/images/doctor_aarav_mehta_1797574156753.jpg',
     experienceYears: 14,
   },
   {
@@ -22,7 +22,7 @@ export const DEFAULT_DOCTORS: Doctor[] = [
     name: 'Dr. Sarah Jenkins',
     specialty: 'Neurology & Headache Medicine',
     room: 'Suite 204',
-    avatar: '/src/assets/images/doctor_elena_vance_1797574160462.jpg',
+    avatar: './src/assets/images/doctor_elena_vance_1797574160462.jpg',
     experienceYears: 11,
   },
   {
@@ -30,7 +30,7 @@ export const DEFAULT_DOCTORS: Doctor[] = [
     name: 'Dr. Priya Sharma',
     specialty: 'Pediatrics & Adolescent Care',
     room: 'Suite 108',
-    avatar: '/src/assets/images/doctor_priya_nair_1797574162193.jpg',
+    avatar: './src/assets/images/doctor_priya_nair_1797574162193.jpg',
     experienceYears: 9,
   },
   {
@@ -38,7 +38,7 @@ export const DEFAULT_DOCTORS: Doctor[] = [
     name: 'Dr. David Chen',
     specialty: 'Orthopedic Surgery',
     room: 'Suite 302',
-    avatar: '/src/assets/images/doctor_marcus_chen_1797574162121.jpg',
+    avatar: './src/assets/images/doctor_marcus_chen_1797574162121.jpg',
     experienceYears: 16,
   },
 ];

@@ -23,10 +23,14 @@ export function DoctorAvatar({ doctor, size = 'md' }: DoctorAvatarProps) {
     .map((part) => part[0]?.toUpperCase() ?? '')
     .join('');
 
-  if (doctor.avatar && !imgFailed) {
+  const resolvedAvatar = doctor.avatar?.startsWith('/src/assets/')
+    ? `.${doctor.avatar}`
+    : doctor.avatar;
+
+  if (resolvedAvatar && !imgFailed) {
     return (
       <img
-        src={doctor.avatar}
+        src={resolvedAvatar}
         alt={`${doctor.name}, ${doctor.specialty}`}
         referrerPolicy="no-referrer"
         onError={() => setImgFailed(true)}
