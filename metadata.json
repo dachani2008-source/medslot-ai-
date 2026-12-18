@@ -1,0 +1,6 @@
+{
+  "name": "MEDSLOT — Intelligent Clinic Management System",
+  "description": "Clinical doctor appointment scheduling command center with real-time 14-slot conflict detection, live schedule boards, and persistent multi-doctor management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
